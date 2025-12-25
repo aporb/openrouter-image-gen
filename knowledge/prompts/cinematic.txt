@@ -1,0 +1,14 @@
+# Cinematic Style Prompts
+
+Use these prompts to generate movie-quality, dramatic imagery.
+
+## Template
+[SCENE], shot in [CAMERA_ANGLE], [LIGHTING] lighting, [COLOR_PALETTE] color palette, cinematic composition, film grain, professional photography, 8K quality
+
+## Examples
+
+A futuristic city at dusk, shot from low angle, golden hour lighting, teal and orange color palette, cinematic composition, film grain, professional photography, 8K quality
+
+An ancient forest with misty morning light, wide shot, soft diffused lighting, cool blue and green color palette, cinematic composition, film grain, professional photography, 8K quality
+
+A portrait of a mysterious figure, close-up shot, dramatic side lighting, monochrome with red accent, cinematic composition, film grain, professional photography, 8K quality

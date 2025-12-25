@@ -1,0 +1,18 @@
+# Photorealistic Style Prompts
+
+Use these prompts to generate hyper-realistic, photograph-like imagery.
+
+## Template
+[SUBJECT], photorealistic, [CAMERA_SETTINGS], [LIGHTING_CONDITIONS], [LENS_TYPE], shallow depth of field, natural skin texture, realistic materials, 8K resolution, professional photography
+
+## Examples
+
+A elderly woman with detailed wrinkles, photorealistic, 85mm lens, soft window lighting, shallow depth of field, natural skin texture, realistic materials, 8K resolution, professional photography
+
+A vintage car on a rainy street, photorealistic, 50mm lens, overcast lighting, reflections on wet pavement, realistic metal and glass textures, 8K resolution, professional photography
+
+A bowl of fresh fruit, photorealistic, macro lens, natural daylight, shallow depth of field, water droplets on surface, realistic skin of fruit, 8K resolution, professional photography
+
+A mountain landscape at sunrise, photorealistic, wide angle lens, golden hour lighting, atmospheric haze, realistic rock and vegetation textures, 8K resolution, professional photography
+
+A corporate office interior, photorealistic, 24mm lens, fluorescent lighting, clean and modern, realistic materials and reflections, 8K resolution, professional photography

@@ -1,0 +1,17 @@
+model_id: google/gemini-3-pro-image-preview
+name: Gemini 3 Pro Image Preview
+description: Google's most advanced image-generation and editing model with significantly improved multimodal reasoning, real-world grounding, and high-fidelity visual synthesis.
+best_for:
+  - professional photography
+  - text rendering
+  - identity preservation
+  - multi-image blending
+  - fine-grained edits
+cost_estimate: $0.008-0.015 per image
+prompt_tips:
+  - Use detailed, descriptive prompts for best results
+  - Specify lighting conditions (e.g., "golden hour", "soft studio lighting")
+  - Include style keywords (e.g., "photorealistic", "cinematic", "editorial")
+  - For text rendering, specify font style and placement
+input_modalities: [text, image]
+output_modalities: [image, text]

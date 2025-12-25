@@ -1,0 +1,18 @@
+# Digital Art Style Prompts
+
+Use these prompts to generate creative digital artwork and illustrations.
+
+## Template
+[SUBJECT], digital art, [ART_MOVEMENT] style, [COLOR_STYLE], [TECHNIQUE], highly detailed, artistic composition, [MOOD] mood
+
+## Examples
+
+A cosmic entity forming from stardust, digital art, surrealism style, vibrant neon colors, digital painting, highly detailed, artistic composition, ethereal mood
+
+A steampunk mechanical dragon, digital art, fantasy style, bronze and copper colors, concept art, highly detailed, artistic composition, majestic mood
+
+An abstract representation of sound waves, digital art, modernism style, gradient colors, vector illustration, highly detailed, artistic composition, dynamic mood
+
+A futuristic city with floating islands, digital art, sci-fi style, cool blue and purple colors, matte painting, highly detailed, artistic composition, wonder mood
+
+A character portrait with flowing energy, digital art, concept art style, warm orange and gold colors, digital painting, highly detailed, artistic composition, heroic mood

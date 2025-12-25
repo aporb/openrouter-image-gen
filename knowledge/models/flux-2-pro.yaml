@@ -1,0 +1,16 @@
+model_id: black-forest-labs/flux.2-pro
+name: Flux 2 Pro
+description: Black Forest Labs' premium image generation model with superior instruction following and detailed image editing capabilities.
+best_for:
+  - photorealistic images
+  - complex compositions
+  - detailed textures
+  - architectural visualization
+cost_estimate: $0.005-0.01 per image
+prompt_tips:
+  - Excellent for realistic scenes and environments
+  - Handles complex multi-object compositions well
+  - Use negative prompts to exclude unwanted elements
+  - Specify art style explicitly (e.g., "oil painting", "digital art")
+input_modalities: [text]
+output_modalities: [image]

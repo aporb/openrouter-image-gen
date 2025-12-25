@@ -1,0 +1,16 @@
+model_id: black-forest-labs/flux.2-max
+name: Flux 2 Max
+description: Black Forest Labs' maximum capability model for the highest quality image generation.
+best_for:
+  - ultra-high resolution
+  - professional quality
+  - fine art
+  - print-ready outputs
+cost_estimate: $0.01-0.03 per image
+prompt_tips:
+  - Use for final, production-quality images
+  - Prompts benefit from artistic terminology
+  - Excellent for detailed landscapes and portraits
+  - Consider higher resolution settings
+input_modalities: [text]
+output_modalities: [image]

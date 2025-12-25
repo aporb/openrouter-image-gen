@@ -1,0 +1,16 @@
+# Anime/Manga Style Prompts
+
+Use these prompts to generate anime, manga, and Japanese-inspired artwork.
+
+## Template
+[SUBJECT], anime style, [ARTIST_INFLUENCE], [EMOTION] expression, cel shading, vibrant colors, clean lines, manga aesthetic, high detail
+
+## Examples
+
+A young warrior with glowing sword, anime style, Makoto Shinkai influence, determined expression, cel shading, vibrant colors, clean lines, manga aesthetic, high detail
+
+A magical girl in transformation sequence, anime style, CLAMP influence, surprised expression, sparkles and effects, pastel colors, clean lines, manga aesthetic, high detail
+
+A cyberpunk street scene at night, anime style, Ghost in the Shell influence, mysterious atmosphere, neon lighting, clean lines, manga aesthetic, high detail
+
+A peaceful countryside landscape, anime style, Studio Ghibli influence, serene expression, soft colors, watercolor aesthetic, detailed background, high detail

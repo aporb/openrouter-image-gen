@@ -1,0 +1,16 @@
+model_id: sourceful/riverflow-v2-max-preview
+name: Riverflow V2 Max Preview
+description: Sourceful's advanced image generation model optimized for creative and artistic outputs.
+best_for:
+  - artistic styles
+  - stylized illustrations
+  - concept art
+  - creative experimentation
+cost_estimate: $0.004-0.008 per image
+prompt_tips:
+  - Excellent for unique, creative interpretations
+  - Works well with style modifiers
+  - Great for character design and illustration
+  - Embraces artistic license with prompts
+input_modalities: [text]
+output_modalities: [image]

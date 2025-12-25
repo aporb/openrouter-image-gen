@@ -1,0 +1,16 @@
+model_id: openai/gpt-5-image
+name: GPT-5 Image
+description: Combines OpenAI's GPT-5 model with state-of-the-art image generation. Offers major improvements in reasoning and user experience.
+best_for:
+  - instruction following
+  - text rendering in images
+  - detailed image editing
+  - brand-consistent visuals
+cost_estimate: $0.008-0.02 per image
+prompt_tips:
+  - Provides excellent adherence to detailed instructions
+  - Great for generating images with specific text overlays
+  - Use clear, step-by-step instructions for complex edits
+  - Maintains consistency across multiple generations
+input_modalities: [text, image]
+output_modalities: [image, text]

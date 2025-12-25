@@ -1,0 +1,16 @@
+model_id: bytedance-seed/seedream-4.5
+name: Seedream 4.5
+description: Bytedance's image generation model for creative and diverse visual outputs.
+best_for:
+  - diverse styles
+  - character generation
+  - anime/manga styles
+  - creative concepts
+cost_estimate: $0.002-0.005 per image
+prompt_tips:
+  - Strong performance with anime and illustration styles
+  - Good for character design
+  - Supports style blending well
+  - Experiment with cultural and artistic references
+input_modalities: [text]
+output_modalities: [image]

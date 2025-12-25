@@ -1,0 +1,16 @@
+model_id: google/gemini-2.5-flash-image
+name: Gemini 2.5 Flash Image
+description: State-of-the-art image generation model with contextual understanding. Capable of image generation, edits, and multi-turn conversations.
+best_for:
+  - quick iterations
+  - concept exploration
+  - creative experiments
+  - multi-turn image refinement
+cost_estimate: $0.001-0.003 per image
+prompt_tips:
+  - Great for rapid prototyping and testing ideas
+  - Supports aspect ratio control via image_config
+  - Can refine images through conversation
+  - Works well with both simple and complex prompts
+input_modalities: [text, image]
+output_modalities: [image, text]

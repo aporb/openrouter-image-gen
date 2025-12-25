@@ -1,0 +1,18 @@
+# Logo Design Prompts
+
+Use these prompts to generate professional logo designs and brand marks.
+
+## Template
+[COMPANY_NAME] logo, [STYLE] style, [COLOR_SCHEME] colors, minimalist, vector art, clean lines, professional branding, [INDUSTRY] industry
+
+## Examples
+
+TechFlow logo, modern minimalist style, blue and white colors, clean lines, professional branding, technology industry
+
+GreenLeaf logo, organic style, green and earth tones, minimalist, vector art, clean lines, professional branding, environmental industry
+
+Spark Innovations logo, bold geometric style, orange and gray colors, clean lines, professional branding, startup industry
+
+Apex Solutions logo, corporate style, navy blue and gold colors, minimalist, vector art, clean lines, professional branding, consulting industry
+
+Nexus logo, futuristic style, purple and cyan colors, clean lines, professional branding, software industry

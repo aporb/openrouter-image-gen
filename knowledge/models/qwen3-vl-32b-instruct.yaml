@@ -1,0 +1,16 @@
+model_id: qwen/qwen3-vl-32b-instruct
+name: Qwen3-VL 32B Instruct
+description: Qwen's most powerful vision-language model with comprehensive text understanding, visual perception, and reasoning capabilities.
+best_for:
+  - document analysis
+  - text extraction from images
+  - visual question answering
+  - multimodal reasoning
+cost_estimate: "$0.0005-0.0015 per 1K tokens (input: $0.50/M, output: $1.50/M)"
+prompt_tips:
+  - Use for document text extraction and OCR tasks
+  - Effective for processing PDF pages and images
+  - Good for detailed visual analysis
+  - Supports complex multimodal queries
+input_modalities: [text, image]
+output_modalities: [text]
